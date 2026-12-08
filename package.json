@@ -40,7 +40,7 @@
   },
   "dependencies": {
     "debug": "^4.4.3",
-    "java-caller": "^6.0.0"
+    "java-caller": "^7.0.0"
   },
   "devDependencies": {
     "@types/debug": "^4.1.13",
